@@ -2,7 +2,7 @@
 
 ### About Me
 
-With a background in signal processing, I enjoy building small software tools for my own projects and sharing them with the open-source community. As my expertise lies in signal processing rather than full-scale software engineering, please consider these repositories as functional prototypes and exploratory tools rather than polished, commercial-grade products.
+With a background in signal processing, physics and electronics, I enjoy building small software tools for my own projects and sharing them with the open-source community. As my expertise lies in signal processing rather than full-scale software engineering, please consider these repositories as functional prototypes and exploratory tools rather than polished, commercial-grade products.
 
 ---
 
