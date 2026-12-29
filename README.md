@@ -10,8 +10,10 @@ With a background in signal processing, physics and electronics, I enjoy buildin
 
 #### ComfyUI Custom Nodes
 
-* **[comfyui-ADN-WebPreview](https://github.com/adnovea/comfyui-ADN-WebPreview)** — A standalone custom ComfyUI node for real-time remote previewing of any data type over HTTP/WebSocket.<br> *(JavaScript / Python • GPL-3.0)*
-* **[comfyui-ADN-toolbox](https://github.com/adnovea/comfyui-ADN-toolbox)** — Image processing, I/O, and metadata toolbox for ComfyUI.<br>*(Python • GPL-3.0)*
+* **[comfyui-ADN-WebPreview](https://github.com/adnovea/comfyui-ADN-WebPreview)** — A lightweight standalone custom ComfyUI node for real-time remote previewing of any data type over HTTP/WebSocket.<br> *(JavaScript / Python • GPL-3.0)*
+* **[comfyui-ADN-toolbox](https://github.com/adnovea/comfyui-ADN-toolbox)** — Custom nodes toolbox for ComfyUI.<br>*(Python • GPL-3.0)*
+* **[comfyui-ADN-Media-IO](https://github.com/adnovea/comfyui-adn-media-io)** — A set of custom ComfyUI nodes for loading and saving media (image, audio, video) with metadata tagging support.<br> *(JavaScript / Python • GPL-3.0)*
+* **[comfyui-ADN-Image-Processing](https://github.com/adnovea/comfyui-ADN-image-processing)** — Nodes for image processing (*parameters adjustements*) and colorimetry correction assisted by VLM.<br> *(JavaScript / Python • GPL-3.0)*
 
 #### IoT, Hardware & Astronomy
 
