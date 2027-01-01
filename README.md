@@ -1,4 +1,4 @@
-![](docs/image1.jpg)
+![](docs/image1.webp)
 
 ### About Me
 
